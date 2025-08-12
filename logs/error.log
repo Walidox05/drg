@@ -1,0 +1,15 @@
+[2025-08-11 18:07:40] Product deletion error {"product_id":29,"error":"Erreur de requ\u00eate : SQLSTATE[42S02]: Base table or view not found: 1146 Table 'droguerie_db.historique_prix' doesn't exist"}
+[2025-08-11 18:08:02] Product deletion error {"product_id":29,"error":"Erreur de requ\u00eate : SQLSTATE[42S02]: Base table or view not found: 1146 Table 'droguerie_db.historique_prix' doesn't exist"}
+[2025-08-11 18:08:08] Product deletion error {"product_id":29,"error":"Erreur de requ\u00eate : SQLSTATE[42S02]: Base table or view not found: 1146 Table 'droguerie_db.historique_prix' doesn't exist"}
+[2025-08-11 18:09:40] Product deletion error {"product_id":29,"error":"Erreur de requ\u00eate : SQLSTATE[42S02]: Base table or view not found: 1146 Table 'droguerie_db.historique_prix' doesn't exist"}
+[2025-08-11 18:10:25] Product deletion error {"product_id":29,"error":"Erreur de requ\u00eate : SQLSTATE[42S02]: Base table or view not found: 1146 Table 'droguerie_db.historique_prix' doesn't exist"}
+[2025-08-11 18:11:10] Product deletion error {"product_id":29,"error":"Erreur de requ\u00eate : SQLSTATE[42S02]: Base table or view not found: 1146 Table 'droguerie_db.historique_prix' doesn't exist"}
+[2025-08-11 18:15:20] Product deleted {"product_id":22,"product_name":"HAMID","deleted_by":1,"timestamp":"2025-08-11 18:15:20"}
+[2025-08-11 18:15:22] Product deleted {"product_id":23,"product_name":"PEM","deleted_by":1,"timestamp":"2025-08-11 18:15:22"}
+[2025-08-11 18:15:23] Product deleted {"product_id":17,"product_name":"POLM","deleted_by":1,"timestamp":"2025-08-11 18:15:23"}
+[2025-08-11 18:15:24] Product deleted {"product_id":14,"product_name":"Pplgc","deleted_by":1,"timestamp":"2025-08-11 18:15:24"}
+[2025-08-11 18:15:25] Product deleted {"product_id":13,"product_name":"Qqq","deleted_by":1,"timestamp":"2025-08-11 18:15:25"}
+[2025-08-11 18:15:28] Product deleted {"product_id":20,"product_name":"ZA","deleted_by":1,"timestamp":"2025-08-11 18:15:28"}
+[2025-08-11 18:18:09] Product deleted {"product_id":30,"product_name":"aa","deleted_by":1,"timestamp":"2025-08-11 18:18:09"}
+[2025-08-12 15:29:31] Product deleted {"product_id":1,"product_name":"madd","deleted_by":2,"timestamp":"2025-08-12 15:29:31"}
+[2025-08-12 16:04:16] Product deleted {"product_id":2,"product_name":"WA","deleted_by":1,"timestamp":"2025-08-12 16:04:16"}
